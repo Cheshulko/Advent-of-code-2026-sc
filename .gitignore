@@ -1,0 +1,7 @@
+target/
+.bsp/
+.metals/
+.bloop/
+.vscode/
+metals.sbt
+.DS_Store
