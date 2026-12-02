@@ -2,7 +2,8 @@ package cm
 
 object Main:
   val days: Map[Int, Day] = Map(
-    1 -> day01.Day01
+    1 -> day01.Day01,
+    2 -> day02.Day02
   )
 
   private val usage =

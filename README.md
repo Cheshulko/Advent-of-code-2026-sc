@@ -1,3 +1,4 @@
 # AdventOfCode2026
 
 - [Day 1: Dusty Shed](src/main/scala/cm/day01/Day01.scala)
+- [Day 2: Fulminating Farmland](src/main/scala/cm/day02/Day02.scala)
