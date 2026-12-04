@@ -4,7 +4,8 @@ object Main:
   val days: Map[Int, Day] = Map(
     1 -> day01.Day01,
     2 -> day02.Day02,
-    3 -> day03.Day03
+    3 -> day03.Day03,
+    4 -> day04.Day04
   )
 
   private val usage =
