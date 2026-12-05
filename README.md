@@ -4,3 +4,4 @@
 - [Day 2: Fulminating Farmland](src/main/scala/cm/day02/Day02.scala)
 - [Day 3: Foggy Forest](src/main/scala/cm/day03/Day03.scala)
 - [Day 4: Perilous Pier](src/main/scala/cm/day04/Day04.scala)
+- [Day 5: Rhythmic Factory](src/main/scala/cm/day05/Day05.scala)
