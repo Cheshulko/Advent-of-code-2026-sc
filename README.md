@@ -5,3 +5,4 @@
 - [Day 3: Foggy Forest](src/main/scala/cm/day03/Day03.scala)
 - [Day 4: Perilous Pier](src/main/scala/cm/day04/Day04.scala)
 - [Day 5: Rhythmic Factory](src/main/scala/cm/day05/Day05.scala)
+- [Day 6: Obscured Airfield](src/main/scala/cm/day06/Day06.scala)
