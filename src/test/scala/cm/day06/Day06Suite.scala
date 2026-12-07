@@ -1,4 +1,4 @@
-package cm.day5
+package cm.day06
 
 import cm.Input
 import cm.day06.Day06

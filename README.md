@@ -6,3 +6,4 @@
 - [Day 4: Perilous Pier](src/main/scala/cm/day04/Day04.scala)
 - [Day 5: Rhythmic Factory](src/main/scala/cm/day05/Day05.scala)
 - [Day 6: Obscured Airfield](src/main/scala/cm/day06/Day06.scala)
+- [Day 7: Lava Flows](src/main/scala/cm/day07/Day07.scala)
