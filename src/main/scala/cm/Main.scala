@@ -10,7 +10,8 @@ object Main:
     6 -> day06.Day06,
     7 -> day07.Day07,
     8 -> day08.Day08,
-    9 -> day09.Day09
+    9 -> day09.Day09,
+    10 -> day10.Day10
   )
 
   private val usage =

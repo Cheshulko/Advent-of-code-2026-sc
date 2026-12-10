@@ -9,3 +9,4 @@
 - [Day 7: Lava Flows](src/main/scala/cm/day07/Day07.scala)
 - [Day 8: Word Pass](src/main/scala/cm/day08/Day08.scala)
 - [Day 9: Peaceful Parlor](src/main/scala/cm/day09/Day09.scala)
+- [Day 10: Icy Expanse](src/main/scala/cm/day10/Day10.scala)
